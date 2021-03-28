@@ -19,7 +19,7 @@
 
 ## Home Page
 * (Logged Out) - Displays list of all food trucks sorted by category, plus most popular list at top. Also includes a prominent search bar allowing customers to find food trucks by location and date.
-* (Logged In) - Adds an additional 'Favorites' section to the standard layout
+* (Logged In) - Adds an additional 'Favorites' section, adds 'Recommended for You' section to general layout.
 
 ## Truck Page
 * (Logged Out) - Displays truck branding, menu, reviews, location map with general dates, and health/dietary standards.
