@@ -13,6 +13,10 @@
 ***
 
 # Initial Page Plan
+## Navigation
+* (Logged Out) - Displays branding, search bar, 'log in' and 'sign up' buttons.
+* (Logged In) - Displays branding, search bar, 'my profile' and 'log out' buttons.
+
 ## Home Page
 * (Logged Out) - Displays list of all food trucks sorted by category, plus most popular list at top. Also includes a prominent search bar allowing customers to find food trucks by location and date.
 * (Logged In) - Adds an additional 'Favorites' section to the standard layout
