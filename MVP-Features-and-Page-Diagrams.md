@@ -5,6 +5,7 @@
 * Favorites
 
 ## Bonus
+* Create a separate 'all trucks' page instead of displaying them all on the home page (to de-clutter).
 * Google maps integration for truck location
 * Photo uploads for reviews and truck branding
 
@@ -13,7 +14,7 @@
 
 # Initial Page Plan
 ## Home Page
-* (Logged Out) - Displays list of food trucks sorted by category, plus most popular list at top. Also includes a prominent search bar allowing customers to find food trucks by location and date.
+* (Logged Out) - Displays list of all food trucks sorted by category, plus most popular list at top. Also includes a prominent search bar allowing customers to find food trucks by location and date.
 * (Logged In) - Adds an additional 'Favorites' section to the standard layout
 
 ## Truck Page
