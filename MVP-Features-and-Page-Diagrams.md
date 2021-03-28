@@ -12,6 +12,6 @@
 ***
 
 # Initial Page Plan
-1. Home Page
-    (Logged Out) - Displays list of food trucks sorted by category, plus most popular list at top
-    (Logged In) - Adds an additional 'Favorites' section to the standard layout
+1. ## Home Page
+* (Logged Out) - Displays list of food trucks sorted by category, plus most popular list at top
+* (Logged In) - Adds an additional 'Favorites' section to the standard layout
