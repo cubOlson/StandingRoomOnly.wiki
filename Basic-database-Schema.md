@@ -1,3 +1,3 @@
-Disclaimer - the free database software I used does not allow the easy representation of model relationships. I will explain these during the review.
+Edited - Wednesday version
 
-![DBSchema](https://github.com/cubOlson/StandingRoomOnly/blob/main/database%20schema%20final.png)
+![DBSchema](https://github.com/cubOlson/StandingRoomOnly/blob/main/DatabaseScheme%20-%20Wednesday.png)
