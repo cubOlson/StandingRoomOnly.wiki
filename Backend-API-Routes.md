@@ -4,4 +4,7 @@
 * /reviews/:id
 * /locations
 * /locations/:id
-* /locationVote/:id
+* /session
+* /users
+* /reservations/truck/:id
+* /reservations/user/:id
