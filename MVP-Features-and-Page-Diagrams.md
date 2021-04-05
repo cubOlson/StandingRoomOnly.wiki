@@ -1,8 +1,7 @@
 # Required MVP Features
-* Create and Search Restaurants
-* Reservations (Location Vote)
-* Ratings/Reviews
-* Favorites
+* Add/update/delete truck reviews
+* add/update/delete reservations
+* Display trucks, locations, contact info
 
 ## Bonus
 * Create a separate 'all trucks' page instead of displaying them all on the home page (to de-clutter).
