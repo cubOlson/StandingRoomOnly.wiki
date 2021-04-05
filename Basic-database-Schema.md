@@ -1,3 +1,3 @@
 Edited - Wednesday version
 
-![DBSchema](https://github.com/cubOlson/StandingRoomOnly/blob/main/DatabaseScheme%20-%20Wednesday.png)
+![DBSchema](https://github.com/cubOlson/StandingRoomOnly/blob/main/authenticate-me/frontend/public/DBFinal.png)
