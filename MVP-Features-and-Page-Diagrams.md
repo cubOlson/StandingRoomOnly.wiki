@@ -1,4 +1,5 @@
 # Required MVP Features
+* User authorization, login, signup, login demo user
 * Add/update/delete truck reviews
 * add/update/delete reservations
 * Display trucks, locations, contact info
